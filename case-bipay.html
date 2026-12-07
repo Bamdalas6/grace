@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D0F3A">
+  <title>Case Study 02: BiPay Product Strategy — Grace Babatunde</title>
+  <meta name="description" content="Research-backed product strategy for BiPay cross-border bill payments by Grace Babatunde: 3 millennial user personas, competitive analysis vs Western Union & Wise, and 3 strategic initiatives.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .cs-media {
+      margin: 2rem 0;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(13, 15, 58, 0.12);
+      box-shadow: 0 20px 48px rgba(13, 15, 58, 0.12);
+      background: #ffffff;
+    }
+    .cs-media img { width: 100%; height: auto; display: block; }
+    .persona-card {
+      padding: 1.5rem;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(13, 15, 58, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .persona-head {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+    .persona-head img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      border: 2px solid var(--cobalt);
+      flex-shrink: 0;
+    }
+    .persona-head h3 { font-size: 1.05rem; font-weight: 800; line-height: 1.2; }
+    .persona-head span { font-size: 0.8rem; color: var(--light-muted); display: block; margin-top: 0.15rem; }
+    .persona-row { font-size: 0.86rem; line-height: 1.5; color: var(--light-muted); }
+    .persona-row strong { color: var(--light-ink); display: block; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.06em; font-family: var(--font-mono); margin-bottom: 0.15rem; }
+    .cs-table-wrap {
+      overflow-x: auto;
+      border-radius: 18px;
+      border: 1px solid rgba(13, 15, 58, 0.12);
+      background: rgba(255, 255, 255, 0.9);
+      margin: 1.5rem 0;
+    }
+    .cs-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; text-align: left; }
+    .cs-table th {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--light-muted);
+      padding: 0.9rem 1rem;
+      border-bottom: 1px solid rgba(13, 15, 58, 0.12);
+    }
+    .cs-table td {
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid rgba(13, 15, 58, 0.08);
+      vertical-align: top;
+    }
+    .cs-table tr:last-child td { border-bottom: none; }
+  </style>
+</head>
+<body class="bg-pastel">
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav is-light" id="siteNav">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span>Grace Babatunde</span>
+      </a>
+      <nav class="nav-links" id="navMenu" aria-label="Primary">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#capabilities">Capabilities</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#contact" class="nav-cta">Let's talk</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="cs-main">
+    <div class="narrow">
+      <section class="cs-hero">
+        <a href="index.html#work" class="cs-back">← Back to case studies</a>
+        <span class="eyebrow">Case Study 02 · Cross-Border Payments · Product Strategy</span>
+        <h1>BiPay — Building a User-Centered Product Strategy</h1>
+        <p class="cs-lead">
+          BiPay is built for millennials to perform cross-border bill payments without stress. This research-backed strategy addresses transaction delays, transparency, service charges, and customer satisfaction.
+        </p>
+
+        <div class="cs-meta">
+          <div class="cs-meta-item"><span class="k">Product</span><span class="v">BiPay</span></div>
+          <div class="cs-meta-item"><span class="k">Presented By</span><span class="v">Babatunde Grace</span></div>
+          <div class="cs-meta-item"><span class="k">Domain</span><span class="v">Cross-Border Bill Payments</span></div>
+          <div class="cs-meta-item"><span class="k">Target Audience</span><span class="v">Millennial Users</span></div>
+          <div class="cs-meta-item"><span class="k">Competitors</span><span class="v">Western Union, Wise</span></div>
+        </div>
+        <div style="margin-bottom:1.5rem;">
+          <a href="assets/bipay-product-strategy.pdf" target="_blank" rel="noopener" class="btn-yellow">View Full Strategy Deck (PDF) ↗</a>
+        </div>
+      </section>
+
+      <div class="cs-media" style="max-width:560px;margin-left:auto;margin-right:auto;">
+        <img src="assets/bipay/bipay-hero.jpg" alt="BiPay Cross-Border Mobile Bill Payments Illustration">
+      </div>
+
+      <div class="cs-callout">
+        <p>“Connected millennial user pain points across reliability, transparency, and fees directly to 3 user personas and 3 strategic initiatives.”</p>
+      </div>
+
+      <!-- Business Analysis, Business Goal & Product Goal -->
+      <section class="cs-section">
+        <span class="eyebrow">01 / Foundation &amp; Goals</span>
+        <h2>Business analysis, business goal &amp; product goal</h2>
+        <div class="cs-grid-3">
+          <div class="cs-panel">
+            <div class="cs-panel-title">Business Analysis</div>
+            <p>BiPay's business strategy revolves around user interfaces that provide not only bill payments across borders, but also seamless transaction processing suited to consumer needs.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-panel-title">Business Goal</div>
+            <p>Democratize financial services so everyone—regardless of background, economic standing, or location—has convenient, secure cross-border payment access.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-panel-title">Product Goal</div>
+            <p>Create a product that enables millennials to carry out bill payments across borders while directly addressing customer pain points.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 User Personas -->
+      <section class="cs-section">
+        <span class="eyebrow">02 / User Personas (Survey Findings)</span>
+        <h2>Three millennial user personas</h2>
+        <p>Deduced from a user survey conducted with millennial users of BiPay across Nigeria:</p>
+        <div class="cs-grid-3">
+          <article class="persona-card">
+            <div class="persona-head">
+              <img src="assets/bipay/persona-bright.jpg" alt="Bright Ikhide">
+              <div>
+                <h3>Bright Ikhide</h3>
+                <span>Age 30 · Software Engineer · Abuja</span>
+              </div>
+            </div>
+            <div class="persona-row"><strong>Momentum</strong>Convenience, swift response</div>
+            <div class="persona-row"><strong>Gain Point</strong>Bill payments without service interruption plus good exchange rate</div>
+            <div class="persona-row"><strong>Pain Point</strong>Delay in transaction flow and lack of transparency</div>
+          </article>
+
+          <article class="persona-card">
+            <div class="persona-head">
+              <img src="assets/bipay/persona-adebimpe.jpg" alt="Adebimpe Abisola">
+              <div>
+                <h3>Adebimpe Abisola</h3>
+                <span>Age 26 · Pharmacist · Port-Harcourt</span>
+              </div>
+            </div>
+            <div class="persona-row"><strong>Momentum</strong>Low service charge, swift customer support response</div>
+            <div class="persona-row"><strong>Gain Point</strong>Improved, user-friendly app interface with cashback bonuses</div>
+            <div class="persona-row"><strong>Pain Point</strong>Delay in reversals after a declined transaction, high service charge</div>
+          </article>
+
+          <article class="persona-card">
+            <div class="persona-head">
+              <img src="assets/bipay/persona-gabriel.jpg" alt="Gabriel Owolanwo">
+              <div>
+                <h3>Gabriel Owolanwo</h3>
+                <span>Age 23 · Forex Trader · Abuja</span>
+              </div>
+            </div>
+            <div class="persona-row"><strong>Momentum</strong>Low service charge, comfort/convenience</div>
+            <div class="persona-row"><strong>Gain Point</strong>Global payments from home plus instant reversals when declined</div>
+            <div class="persona-row"><strong>Pain Point</strong>Service glitch, high service charge</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Competitive Analysis -->
+      <section class="cs-section">
+        <span class="eyebrow">03 / Competitive Analysis</span>
+        <h2>Evaluating BiPay against Western Union &amp; Wise</h2>
+        <div class="cs-table-wrap">
+          <table class="cs-table">
+            <thead>
+              <tr>
+                <th>Dimension</th>
+                <th>BiPay</th>
+                <th>Western Union</th>
+                <th>Wise</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Services</strong></td><td>Bill payment across borders</td><td>Send/receive money internationally (businesses, NGOs, consumers)</td><td>Manage money across borders</td></tr>
+              <tr><td><strong>Transaction Fee</strong></td><td>$4.62 to $5.33</td><td>$0.65 to $3.76</td><td>0.21 GBP to 4.28 GBP</td></tr>
+              <tr><td><strong>Market Share / Growth</strong></td><td>5% share · 0.28% growth</td><td>50% share · 7.55% growth</td><td>20% share · 4.58% growth</td></tr>
+              <tr><td><strong>Market Strategies</strong></td><td>Content Marketing</td><td>Email marketing, SEO</td><td>Influencer marketing, advertising</td></tr>
+              <tr><td><strong>Customer Satisfaction</strong></td><td>2.5 / 10</td><td>6.42 / 10</td><td>5.55 / 10</td></tr>
+              <tr><td><strong>Merits</strong></td><td>Easily and efficiently managed</td><td>Convenience and access to diverse currencies</td><td>Low transaction fee and globally recognized</td></tr>
+              <tr><td><strong>Demerits</strong></td><td>High transaction fee and low recognition</td><td>Exposure to fraudulent activities, channel variation</td><td>Limited customer support</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Initiatives & Implementation Plan -->
+      <section class="cs-section">
+        <span class="eyebrow">04 / Action Plan &amp; Initiatives</span>
+        <h2>Three strategic initiatives</h2>
+        <div class="cs-media">
+          <img src="assets/bipay/bipay-action-plan.jpg" alt="BiPay Initiatives and Implementation Action Plan">
+        </div>
+        <div class="cs-grid-3">
+          <div class="cs-panel">
+            <span class="eyebrow" style="margin-bottom:0.5rem;">Initiative 01</span>
+            <div class="cs-panel-title">Reliability &amp; User Experience</div>
+            <p>Increase server capacity, add redundancies (backup servers / duplicate storage), and streamline the UI to eliminate service interruptions and user errors.</p>
+          </div>
+          <div class="cs-panel">
+            <span class="eyebrow" style="margin-bottom:0.5rem;">Initiative 02</span>
+            <div class="cs-panel-title">Rewards &amp; Retention</div>
+            <p>Add cashback bonuses and loyalty programs alongside structured user feedback to boost satisfaction and retention.</p>
+          </div>
+          <div class="cs-panel">
+            <span class="eyebrow" style="margin-bottom:0.5rem;">Initiative 03</span>
+            <div class="cs-panel-title">Instant Transaction Reversals</div>
+            <p>Partner with engineering to implement instant transaction reversals, educate users, conduct usability testing, and monitor outcomes.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <span class="eyebrow">05 / Outcome &amp; Impact</span>
+        <h2>Strategic clarity &amp; implementation direction</h2>
+        <p>
+          Delivered a research-backed product strategy connecting user pain points to product initiatives and competitor gaps—building trust, loyalty, and retention.
+        </p>
+        <div class="cs-note">
+          <strong>Scope note:</strong> The strategy document presents recommendations rather than post-launch metrics. Separately, during my tenure at BiPay (March 2023 – August 2024), I improved payment routing and reduced user transaction friction by 14%.
+        </div>
+      </section>
+
+      <div class="cs-next">
+        <a href="case-piggyvest.html" class="btn-secondary-light">← Previous: PiggyVest</a>
+        <a href="case-jira.html" class="btn-yellow">Next: Backlog &amp; Jira Optimization →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-bar" style="border-top:none;padding-top:0;">
+        <span>© 2026 Lagos, Nigeria · UTC+1 · Open to remote.</span>
+        <div class="footer-socials">
+          <a href="mailto:gracebabatunde2000@gmail.com">gracebabatunde2000@gmail.com</a>
+          <a href="https://www.linkedin.com/in/grace-babatunde" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

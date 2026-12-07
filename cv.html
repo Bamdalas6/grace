@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grace Babatunde — Product Manager CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink: #0D0F3A; --muted: #4B506B; --border: rgba(13, 15, 58, 0.14); --yellow: #FFCA1A; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; color: var(--ink); background: #F5F5FA; line-height: 1.55; padding: 2rem 1rem; }
+    .cv-toolbar { max-width: 820px; margin: 0 auto 1.25rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.65rem 1.25rem; border-radius: 999px; font-weight: 700; font-size: 0.88rem; text-decoration: none; cursor: pointer; border: none; }
+    .btn-back { background: #fff; color: var(--ink); border: 1px solid var(--border); }
+    .btn-print { background: var(--yellow); color: var(--ink); }
+    .cv-sheet { max-width: 820px; margin: 0 auto; background: #fff; padding: 2.75rem; border-radius: 16px; box-shadow: 0 18px 48px rgba(13, 15, 58, 0.08); }
+    h1 { font-family: 'Anton', sans-serif; font-size: 2.5rem; letter-spacing: 0.01em; text-transform: uppercase; line-height: 1; }
+    .role { font-weight: 700; font-size: 1rem; margin-top: 0.4rem; }
+    .contact { font-size: 0.86rem; color: var(--muted); margin-top: 0.45rem; display: flex; flex-wrap: wrap; gap: 0.5rem 1.15rem; }
+    .contact a { color: inherit; }
+    .sec { margin-top: 1.75rem; padding-top: 1.15rem; border-top: 1px solid var(--border); }
+    h2 { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: #1736C9; margin-bottom: 0.85rem; }
+    .item { margin-bottom: 1rem; }
+    .item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+    .item-head strong { font-size: 0.98rem; }
+    .item-head span { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--muted); }
+    .item p { font-size: 0.92rem; color: var(--muted); margin-top: 0.25rem; }
+    .skills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .skills span { font-size: 0.82rem; padding: 0.3rem 0.75rem; border-radius: 999px; background: #F5F5FA; border: 1px solid var(--border); font-weight: 600; }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .cv-toolbar { display: none; }
+      .cv-sheet { box-shadow: none; padding: 0; border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-toolbar">
+    <a href="index.html" class="btn btn-back">← Back to Portfolio</a>
+    <button type="button" class="btn btn-print" onclick="window.print()">Save as PDF / Print</button>
+  </div>
+
+  <main class="cv-sheet">
+    <header style="display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap;">
+      <img src="assets/grace-headshot.jpg" alt="Grace Babatunde" style="width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid #FFCA1A;">
+      <div>
+        <h1>Grace Babatunde</h1>
+        <div class="role">Product Manager | Fintech, SaaS &amp; Digital Products</div>
+        <div class="contact">
+          <span>Lagos, Nigeria (UTC+1 · Open to remote WAT &amp; CET)</span>
+          <a href="mailto:gracebabatunde2000@gmail.com">gracebabatunde2000@gmail.com</a>
+          <a href="https://www.linkedin.com/in/grace-babatunde" target="_blank" rel="noopener">linkedin.com/in/grace-babatunde</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="sec">
+      <h2>Summary</h2>
+      <p style="font-size:0.94rem;color:var(--muted);">
+        Product Manager with 3+ years of experience working across fintech, B2B software and digital products. Experienced in user research, product discovery, PRD authoring, backlog management, Agile delivery and cross-functional collaboration with distributed teams.
+      </p>
+    </section>
+
+    <section class="sec">
+      <h2>Professional Experience</h2>
+      <div class="item">
+        <div class="item-head"><strong>TBT Agro &amp; WhooshNG</strong><span>Jul 2026 – Dec 2026</span></div>
+        <p>Researched buyer and supplier needs across two platforms and explored a China-to-Nigeria sourcing workflow.</p>
+      </div>
+      <div class="item">
+        <div class="item-head"><strong>XTI-DATA (PropTRUST Navigator)</strong><span>Mar 2026 – May 2026</span></div>
+        <p>Delivered 12+ product improvements and reduced delivery bottlenecks by 25%. Prioritized first-release features, engineering sequencing, identity verification, and audit trails for an 8-stage conveyancing platform (live in pre-launch with 14-day free trial).</p>
+      </div>
+      <div class="item">
+        <div class="item-head"><strong>SynergyHub — Contract</strong><span>Feb 2025 – Sep 2025</span></div>
+        <p>Facilitated daily Scrum for B2B features and saved approximately 4 hours of meetings per week.</p>
+      </div>
+      <div class="item">
+        <div class="item-head"><strong>Tann Mann Gaadi Ventures</strong><span>Sep 2024 – Jan 2025</span></div>
+        <p>Reduced component development timelines by 15% across distributed teams (Nigeria, India, US). Restructured Jira around a 6-stage workflow and cut sprint planning durations by 30%.</p>
+      </div>
+      <div class="item">
+        <div class="item-head"><strong>BiPay</strong><span>Mar 2023 – Aug 2024</span></div>
+        <p>Improved payment routing and reduced user transaction friction by 14%.</p>
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>Selected Product Case Studies</h2>
+      <div class="item">
+        <div class="item-head"><strong>Zuno — Fintech Money-Transfer Concept (Nigeria)</strong><span>Solo Project · Prototype</span></div>
+        <p>Surveyed 8 Nigerian banking-app users (50% struggled with too many steps; 25% faced failed/delayed transfers). Cut transfer flow to 3 screens, designed a failed-transfer return tracker, added SMS fallback alerts, mapped to CBN rules (BVN/NIN, device binding, 24h limits), wrote a P0–P2 PRD, and built a working prototype (zunoresilient-app.netlify.app).</p>
+      </div>
+      <div class="item">
+        <div class="item-head"><strong>PiggyVest — Savings Retention Analysis</strong><span>Independent Study · Jul 2025</span></div>
+        <p>Interviewed/surveyed 5 users (4/5 forgot manual Flex Dollar transfers; 3/5 found plans confusing; 5/5 wanted visual tracking). Benchmarked ChipperCash, Kuda, and ALAT; prioritized AutoFlex, dashboard, and onboarding.</p>
+      </div>
+      <div class="item">
+        <div class="item-head"><strong>BiPay — Cross-Border Product Strategy</strong><span>Product Strategy</span></div>
+        <p>Created 3 millennial user personas, benchmarked against Western Union and Wise, and defined 3 strategic initiatives.</p>
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>Education &amp; Endorsements</h2>
+      <div class="item">
+        <div class="item-head"><strong>AltSchool Africa — Diploma in Product Management</strong><span>Aug 30, 2024</span></div>
+        <p>School of Product · Certificate ID: REF-WvRRbbJLMzLWJjcSTP · <a href="assets/altschool-pm-certificate.pdf" target="_blank" rel="noopener" style="color:#1736C9;font-weight:700;">View Certificate (PDF) ↗</a></p>
+      </div>
+      <div class="item">
+        <div class="item-head"><strong>Letter of Recommendation — The Tann Mann Foundation (Lead Product Manager)</strong><span>Sep 3, 2025</span></div>
+        <p>Confirmed Lead Product Manager (Feb 2025 – Sep 2025): led roadmap planning, user research, user stories &amp; acceptance criteria, UX process restructure, API integration/testing, and sprint delivery. Signed by Rahul Nathan, Trustee · <a href="assets/tann-mann-recommendation.pdf" target="_blank" rel="noopener" style="color:#1736C9;font-weight:700;">View Recommendation (PDF) ↗</a></p>
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>Core Capabilities</h2>
+      <div class="skills">
+        <span>User Research &amp; Discovery</span>
+        <span>Product Strategy</span>
+        <span>PRDs &amp; User Stories</span>
+        <span>Prioritization (P0–P2)</span>
+        <span>Jira &amp; Backlog Management</span>
+        <span>Agile &amp; Scrum</span>
+        <span>Fintech &amp; CBN Compliance</span>
+        <span>Distributed Teams</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D0F3A">
+  <title>Case Study 05: Zuno Fintech Money-Transfer Concept — Grace Babatunde</title>
+  <meta name="description" content="Zuno: a Nigerian fintech money-transfer concept by Grace Babatunde—solo research, PRD, UX/UI design, and working prototype mapped to CBN rules.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-pastel">
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav is-light" id="siteNav">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span>Grace Babatunde</span>
+      </a>
+      <nav class="nav-links" id="navMenu" aria-label="Primary">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#capabilities">Capabilities</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#contact" class="nav-cta">Let's talk</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="cs-main">
+    <div class="narrow">
+      <section class="cs-hero">
+        <a href="index.html#work" class="cs-back">← Back to case studies</a>
+        <span class="eyebrow">Case Study 05 · Fintech · Nigeria · Solo Project</span>
+        <h1>Zuno — Money-Transfer Concept</h1>
+        <p class="cs-lead">
+          A Nigerian fintech money-transfer concept built end-to-end—covering user research, full PRD, CBN-compliant UX/UI design, and a working interactive prototype.
+        </p>
+
+        <div class="cs-meta">
+          <div class="cs-meta-item"><span class="k">Scope</span><span class="v">Solo Project</span></div>
+          <div class="cs-meta-item"><span class="k">Deliverables</span><span class="v">Research, PRD, UX/UI, Prototype</span></div>
+          <div class="cs-meta-item"><span class="k">Market</span><span class="v">Nigeria (CBN-Mapped)</span></div>
+          <div class="cs-meta-item"><span class="k">Sample</span><span class="v">8 Banking-App Users</span></div>
+          <div class="cs-meta-item"><span class="k">SUS Target</span><span class="v">80+ Score</span></div>
+          <div class="cs-meta-item"><span class="k">Live Prototype</span><span class="v"><a href="https://zunoresilient-app.netlify.app/" target="_blank" rel="noopener" style="text-decoration:underline;">zunoresilient-app.netlify.app ↗</a></span></div>
+        </div>
+        <div style="margin-bottom:2rem;">
+          <a href="https://zunoresilient-app.netlify.app/" target="_blank" rel="noopener" class="btn-yellow">Try Live Prototype ↗</a>
+        </div>
+      </section>
+
+      <div class="cs-callout">
+        <p>“50% of surveyed Nigerian banking-app users struggle with too many steps, and 25% experience failed or delayed transfers.”</p>
+      </div>
+
+      <section class="cs-section">
+        <span class="eyebrow">01 / User Research</span>
+        <h2>Pinpointing transfer friction in Nigerian banking apps</h2>
+        <p>
+          I surveyed 8 Nigerian banking-app users to understand what slows them down or breaks trust when sending money. Two clear pain points emerged:
+        </p>
+
+        <div class="cs-grid-2">
+          <div class="cs-panel">
+            <div class="cs-stat">50%</div>
+            <div class="cs-panel-title">Too many steps</div>
+            <p>Half of surveyed users struggled with excessive screens and repetitive confirmation steps during routine transfers.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-stat">25%</div>
+            <div class="cs-panel-title">Failed or delayed transfers</div>
+            <p>Users experienced failed or delayed transfers—including being debited for a transfer that didn't complete without clear visibility.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <span class="eyebrow">02 / Product &amp; UX Solutions</span>
+        <h2>Streamlined 3-screen flow &amp; failed-transfer return tracker</h2>
+        <div class="cs-flow">
+          <div class="cs-flow-step"><span class="step-n">Screen 01</span><span class="step-t">Recipient</span></div>
+          <div class="cs-flow-step"><span class="step-n">Screen 02</span><span class="step-t">Amount</span></div>
+          <div class="cs-flow-step"><span class="step-n">Screen 03</span><span class="step-t">Confirm</span></div>
+        </div>
+        <ul class="cs-list">
+          <li><strong>3-screen transfer flow:</strong> Cut the transfer flow to 3 screens (recipient, amount, confirm) for returning, verified users.</li>
+          <li><strong>Failed-transfer return tracker:</strong> Designed a transparent tracker showing the debit, the failure, and the money coming back—directly addressing the research finding where a user was debited for an incomplete transfer.</li>
+          <li><strong>SMS fallback alerts:</strong> Added SMS fallback alerts so users still receive transaction updates when mobile data is off.</li>
+          <li><strong>CBN compliance mapping:</strong> Mapped the design to CBN rules—including tiered KYC (BVN/NIN), device binding, and first-24-hour limits—keeping the required steps and removing only the unnecessary ones.</li>
+        </ul>
+      </section>
+
+      <section class="cs-section">
+        <span class="eyebrow">03 / PRD &amp; Working Prototype</span>
+        <h2>Prioritized requirements &amp; interactive validation</h2>
+        <p>
+          I wrote a full Product Requirements Document (PRD) with prioritized features (<strong>P0 to P2</strong>), security requirements, and measurable success targets, then built a working prototype featuring:
+        </p>
+        <ul class="cs-list">
+          <li>Limit and balance validation before transfer submission.</li>
+          <li>PIN confirmation step for transaction authorization.</li>
+          <li>Live status timeline tracking transfer progress.</li>
+          <li>Interactive failed-transfer demo illustrating the return tracker.</li>
+        </ul>
+        <p style="margin-top:1.25rem;">
+          <a href="https://zunoresilient-app.netlify.app/" target="_blank" rel="noopener" class="btn-secondary-light">Launch Working Prototype (zunoresilient-app.netlify.app) ↗</a>
+        </p>
+      </section>
+
+      <section class="cs-section">
+        <span class="eyebrow">04 / Testing Success Targets</span>
+        <h2>Measurable usability benchmarks</h2>
+        <div class="cs-grid-3">
+          <div class="cs-panel">
+            <div class="cs-stat">&lt; 30s</div>
+            <div class="cs-panel-title">Transfer time</div>
+            <p>Complete a standard transfer in under 30 seconds.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-stat">90%</div>
+            <div class="cs-panel-title">Task success rate</div>
+            <p>Target task completion rate during usability testing.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-stat">80+</div>
+            <div class="cs-panel-title">SUS score</div>
+            <p>System Usability Scale target score of 80 or higher.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="cs-next">
+        <a href="case-proptrust.html" class="btn-secondary-light">← Previous: PropTRUST Navigator</a>
+        <a href="index.html#contact" class="btn-yellow">Let's talk →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-bar" style="border-top:none;padding-top:0;">
+        <span>© 2026 Lagos, Nigeria · UTC+1 · Open to remote.</span>
+        <div class="footer-socials">
+          <a href="mailto:gracebabatunde2000@gmail.com">gracebabatunde2000@gmail.com</a>
+          <a href="https://www.linkedin.com/in/grace-babatunde" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

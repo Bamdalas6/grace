@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D0F3A">
+  <title>Case Study 03: Product Backlog &amp; Jira Optimization — Grace Babatunde</title>
+  <meta name="description" content="Agile Product Management Case Study — On-Demand Service Marketplace. How Grace Babatunde transformed a disorganized backlog into structured, sprint-ready work across Nigeria, India, and the US.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .cs-media {
+      margin: 2rem 0;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(13, 15, 58, 0.12);
+      box-shadow: 0 20px 48px rgba(13, 15, 58, 0.12);
+      background: #141414;
+    }
+    .cs-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .cs-table-wrap {
+      overflow-x: auto;
+      border-radius: 18px;
+      border: 1px solid rgba(13, 15, 58, 0.12);
+      background: rgba(255, 255, 255, 0.88);
+      margin: 1.5rem 0;
+    }
+    .cs-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      text-align: left;
+    }
+    .cs-table th {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--light-muted);
+      padding: 0.95rem 1.1rem;
+      border-bottom: 1px solid rgba(13, 15, 58, 0.12);
+    }
+    .cs-table td {
+      padding: 0.9rem 1.1rem;
+      border-bottom: 1px solid rgba(13, 15, 58, 0.08);
+    }
+    .cs-table tr:last-child td { border-bottom: none; }
+    .badge {
+      display: inline-block;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .b-high { background: #FEE2E2; color: #991B1B; }
+    .b-med { background: #FEF3C7; color: #92400E; }
+    .b-low { background: #DCFCE7; color: #166534; }
+    .story-quote {
+      font-style: italic;
+      font-size: 0.92rem;
+      color: var(--light-ink);
+      margin-bottom: 0.85rem;
+      line-height: 1.5;
+    }
+    .story-ac {
+      list-style: disc;
+      padding-left: 1.15rem;
+      font-size: 0.86rem;
+      color: var(--light-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+  </style>
+</head>
+<body class="bg-pastel">
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav is-light" id="siteNav">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span>Grace Babatunde</span>
+      </a>
+      <nav class="nav-links" id="navMenu" aria-label="Primary">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#capabilities">Capabilities</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#contact" class="nav-cta">Let's talk</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="cs-main">
+    <div class="narrow">
+      <section class="cs-hero">
+        <a href="index.html#work" class="cs-back">← Back to case studies</a>
+        <span class="eyebrow">Portfolio Sample · Anonymized · Agile Product Management</span>
+        <h1>Product Backlog &amp; Jira Optimization</h1>
+        <p class="cs-lead">
+          A high-velocity on-demand service marketplace connecting customers with verified local providers. As Product Manager, I owned the full delivery pipeline—from strategy through sprint-ready execution across Nigeria, India, and the United States.
+        </p>
+
+        <div class="cs-meta">
+          <div class="cs-meta-item"><span class="k">Company</span><span class="v">Tann Mann Gaadi Ventures</span></div>
+          <div class="cs-meta-item"><span class="k">Role</span><span class="v">Product Manager</span></div>
+          <div class="cs-meta-item"><span class="k">Timeline</span><span class="v">Sep 2024 – Jan 2025</span></div>
+          <div class="cs-meta-item"><span class="k">Product</span><span class="v">On-Demand Service Marketplace</span></div>
+          <div class="cs-meta-item"><span class="k">Teams</span><span class="v">Nigeria · India · United States</span></div>
+        </div>
+        <div style="margin-bottom:1.5rem;">
+          <a href="assets/backlog-jira-case-study.pdf" target="_blank" rel="noopener" class="btn-yellow">View Full Case Study Deck (PDF) ↗</a>
+        </div>
+      </section>
+
+      <div class="cs-media">
+        <img src="assets/jira/jira-hero.jpg" alt="Product Management Kanban and Sprint Analytics Dashboard">
+      </div>
+
+      <div class="cs-callout">
+        <p>“Reduced sprint planning session durations by 30% and cut component development timelines by 15% across distributed teams.”</p>
+      </div>
+
+      <!-- Project Overview -->
+      <section class="cs-section">
+        <span class="eyebrow">01 / Project Overview</span>
+        <h2>What we built, and how</h2>
+        <div class="cs-grid-2">
+          <div class="cs-panel">
+            <div class="cs-panel-title">Backlog Management</div>
+            <p>Created and continuously refined the product backlog, prioritizing features by business value and user impact.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-panel-title">User Stories &amp; Criteria</div>
+            <p>Wrote clear, testable user stories with acceptance criteria that reduced ambiguity for engineering teams.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-panel-title">Jira Optimization</div>
+            <p>Restructured workflows, labels, and sprint boards to improve team velocity and reporting accuracy.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-panel-title">Cross-Functional Delivery</div>
+            <p>Coordinated engineers, designers, and stakeholders across Nigeria, India, and the United States.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Structured Prioritization at Scale -->
+      <section class="cs-section">
+        <span class="eyebrow">02 / Product Backlog</span>
+        <h2>Structured prioritization at scale</h2>
+        <p>A living backlog organized by epic, priority, and sprint—ensuring every team member knew what to build and why.</p>
+        <div class="cs-table-wrap">
+          <table class="cs-table">
+            <thead>
+              <tr>
+                <th>Epic</th>
+                <th>Feature</th>
+                <th>Priority</th>
+                <th>Sprint</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Authentication</strong></td><td>Email/password login, social auth</td><td><span class="badge b-high">High</span></td><td>Sprint 1</td><td>Done</td></tr>
+              <tr><td><strong>User Profile</strong></td><td>Customer &amp; provider profiles</td><td><span class="badge b-high">High</span></td><td>Sprint 1</td><td>Done</td></tr>
+              <tr><td><strong>Marketplace</strong></td><td>Service listing &amp; search</td><td><span class="badge b-high">High</span></td><td>Sprint 2</td><td>In Progress</td></tr>
+              <tr><td><strong>Orders</strong></td><td>Order creation &amp; tracking</td><td><span class="badge b-med">Medium</span></td><td>Sprint 2</td><td>Ready</td></tr>
+              <tr><td><strong>Payments</strong></td><td>Integrated checkout flow</td><td><span class="badge b-med">Medium</span></td><td>Sprint 3</td><td>Planned</td></tr>
+              <tr><td><strong>Reviews</strong></td><td>Rating &amp; feedback system</td><td><span class="badge b-low">Low</span></td><td>Sprint 3</td><td>Planned</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- User Stories & Acceptance Criteria -->
+      <section class="cs-section">
+        <span class="eyebrow">03 / User Stories &amp; Acceptance Criteria</span>
+        <h2>Clarity built into every story</h2>
+        <p>Each user story follows the standard format with explicit, testable acceptance criteria—eliminating ambiguity before a single line of code is written.</p>
+        <div class="cs-grid-3">
+          <div class="cs-panel">
+            <div class="cs-panel-title">Order Tracking</div>
+            <p class="story-quote">“As a customer, I want to track my order in real time so I know exactly when my service provider will arrive.”</p>
+            <ul class="story-ac">
+              <li>Live map with provider location</li>
+              <li>Push notifications for status changes</li>
+              <li>Estimated time of arrival (ETA) display</li>
+              <li>Order confirmation screen</li>
+            </ul>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-panel-title">Service Search</div>
+            <p class="story-quote">“As a customer, I want to search for services by category and location so I can find the right provider quickly.”</p>
+            <ul class="story-ac">
+              <li>Category filter with icons</li>
+              <li>Location-based results (GPS or manual)</li>
+              <li>Sort by rating, price, and distance</li>
+              <li>Empty state with recommendations</li>
+            </ul>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-panel-title">Provider Reviews</div>
+            <p class="story-quote">“As a customer, I want to leave a review after service completion so future customers can make informed decisions.”</p>
+            <ul class="story-ac">
+              <li>Star rating (1–5) with optional text</li>
+              <li>Review submission post-order completion</li>
+              <li>Provider response capability</li>
+              <li>Moderation flag for inappropriate content</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sprint Planning -->
+      <section class="cs-section">
+        <span class="eyebrow">04 / Sprint Planning</span>
+        <h2>Three sprints. One cohesive roadmap.</h2>
+        <p>A phased delivery approach that balanced foundational infrastructure with customer-facing features—each sprint building on the last.</p>
+        <div class="cs-media">
+          <img src="assets/jira/jira-sprint-planning.jpg" alt="Agile Sprint Planning Session">
+        </div>
+        <div class="cs-grid-3">
+          <div class="cs-panel">
+            <span class="eyebrow" style="margin-bottom:0.4rem;">Sprint 1</span>
+            <div class="cs-panel-title">Foundation</div>
+            <ul class="story-ac">
+              <li>Authentication (email + social)</li>
+              <li>User profile setup</li>
+              <li>Push notification system</li>
+            </ul>
+          </div>
+          <div class="cs-panel">
+            <span class="eyebrow" style="margin-bottom:0.4rem;">Sprint 2</span>
+            <div class="cs-panel-title">Core Experience</div>
+            <ul class="story-ac">
+              <li>Marketplace listing &amp; search</li>
+              <li>Order creation flow</li>
+              <li>Provider discovery</li>
+            </ul>
+          </div>
+          <div class="cs-panel">
+            <span class="eyebrow" style="margin-bottom:0.4rem;">Sprint 3</span>
+            <div class="cs-panel-title">Transactions</div>
+            <ul class="story-ac">
+              <li>Payment integration</li>
+              <li>Delivery &amp; tracking</li>
+              <li>Reviews &amp; ratings</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Jira Workflow Optimization -->
+      <section class="cs-section">
+        <span class="eyebrow">05 / Jira Workflow Optimization</span>
+        <h2>From chaos to clarity</h2>
+        <div class="cs-media">
+          <img src="assets/jira/jira-workflow.jpg" alt="Six-Stage Jira Workflow: Backlog, To Do, In Progress, Code Review, Testing, Done">
+        </div>
+        <ul class="cs-list">
+          <li><strong>Story point estimation:</strong> Introduced planning poker for consistent effort sizing.</li>
+          <li><strong>Labels &amp; components:</strong> Standardized tagging for faster filtering and reporting.</li>
+          <li><strong>Workflow automation:</strong> Auto-transitions for repetitive status changes.</li>
+          <li><strong>Definition of Done:</strong> Shared checklist enforced at sprint review.</li>
+        </ul>
+      </section>
+
+      <!-- Business Outcomes -->
+      <section class="cs-section">
+        <span class="eyebrow">06 / Business Outcomes</span>
+        <h2>Measurable impact across every sprint</h2>
+        <p>Process improvements translated directly into team performance—faster planning cycles, cleaner handoffs, and fewer blockers.</p>
+        <div class="cs-grid-3">
+          <div class="cs-panel">
+            <div class="cs-panel-title">Sprint Readiness</div>
+            <p>Every sprint began with fully groomed, prioritized stories—zero ambiguity on day one.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-panel-title">Improved Collaboration</div>
+            <p>Cross-functional alignment improved through shared Jira boards and clear ownership.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-panel-title">Reduced Ambiguity</div>
+            <p>Acceptance criteria eliminated rework cycles and reduced QA defect rates.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-stat">−30%</div>
+            <div class="cs-panel-title">Faster Planning</div>
+            <p>Sprint planning sessions shortened by 30% as story quality and clarity improved.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-panel-title">Better Handoff</div>
+            <p>Engineers received sprint-ready tickets with clear criteria, reducing back-and-forth.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-stat">−15%</div>
+            <div class="cs-panel-title">Clear Priorities &amp; Speed</div>
+            <p>Stakeholders had full visibility into trade-offs, and component dev timelines dropped 15%.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="cs-next">
+        <a href="case-bipay.html" class="btn-secondary-light">← Previous: BiPay</a>
+        <a href="case-proptrust.html" class="btn-yellow">Next: PropTRUST Navigator →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-bar" style="border-top:none;padding-top:0;">
+        <span>© 2026 Lagos, Nigeria · UTC+1 · Open to remote.</span>
+        <div class="footer-socials">
+          <a href="mailto:gracebabatunde2000@gmail.com">gracebabatunde2000@gmail.com</a>
+          <a href="https://www.linkedin.com/in/grace-babatunde" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

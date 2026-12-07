@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D0F3A">
+  <title>Case Study 01: PiggyVest Retention Analysis — Grace Babatunde</title>
+  <meta name="description" content="Self-initiated Product Manager analysis of PiggyVest (July 31, 2025): user research, competitor benchmarking vs ChipperCash, Kuda & ALAT, AutoFlex prioritization & trade-offs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .cs-media {
+      margin: 1.75rem 0;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(13, 15, 58, 0.12);
+      box-shadow: 0 20px 48px rgba(13, 15, 58, 0.12);
+      background: #ffffff;
+    }
+    .cs-media img { width: 100%; height: auto; display: block; }
+    .cs-table-wrap {
+      overflow-x: auto;
+      border-radius: 18px;
+      border: 1px solid rgba(13, 15, 58, 0.12);
+      background: rgba(255, 255, 255, 0.9);
+      margin: 1.5rem 0;
+    }
+    .cs-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
+    .cs-table th {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--light-muted);
+      padding: 0.9rem 1rem;
+      border-bottom: 1px solid rgba(13, 15, 58, 0.12);
+    }
+    .cs-table td {
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid rgba(13, 15, 58, 0.08);
+    }
+    .cs-table tr:last-child td { border-bottom: none; }
+  </style>
+</head>
+<body class="bg-pastel">
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav is-light" id="siteNav">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span>Grace Babatunde</span>
+      </a>
+      <nav class="nav-links" id="navMenu" aria-label="Primary">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#capabilities">Capabilities</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#contact" class="nav-cta">Let's talk</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="cs-main">
+    <div class="narrow">
+      <section class="cs-hero">
+        <a href="index.html#work" class="cs-back">← Back to case studies</a>
+        <span class="eyebrow">Case Study 01 · Product Manager Analysis (Self-Initiated) · Fintech</span>
+        <h1>PiggyVest — Improving Savings Retention</h1>
+        <p class="cs-lead">
+          PiggyVest is a digital savings and investment platform. Scope: analyze user experience for saving &amp; investment features and propose improvements for retention, clarity, and engagement.
+        </p>
+
+        <div class="cs-meta">
+          <div class="cs-meta-item"><span class="k">Type</span><span class="v">Self-Initiated Analysis</span></div>
+          <div class="cs-meta-item"><span class="k">Date</span><span class="v">July 31, 2025</span></div>
+          <div class="cs-meta-item"><span class="k">Timeline</span><span class="v">1–2 weeks</span></div>
+          <div class="cs-meta-item"><span class="k">Sample</span><span class="v">n = 5 Users</span></div>
+          <div class="cs-meta-item"><span class="k">Benchmark</span><span class="v">ChipperCash, Kuda, ALAT</span></div>
+        </div>
+        <div style="margin-bottom:1.5rem;">
+          <a href="assets/piggyvest-case-study.pdf" target="_blank" rel="noopener" class="btn-yellow">View Full Case Study Deck (PDF) ↗</a>
+        </div>
+      </section>
+
+      <div class="cs-callout">
+        <p>“4/5 forgot to manually move funds to Flex Dollar, 3/5 found multiple savings plans confusing, and all 5 wanted visual tracking of goals and returns.”</p>
+      </div>
+
+      <!-- Problem / Opportunity -->
+      <section class="cs-section">
+        <span class="eyebrow">01 / Problem &amp; Opportunity</span>
+        <h2>User pain points &amp; opportunity statement</h2>
+        <div class="cs-grid-2">
+          <div class="cs-panel">
+            <div class="cs-panel-title">User Pain Points / Market Gaps</div>
+            <ul class="cs-list" style="margin:0.5rem 0 0;">
+              <li><strong>No Autosave for Flex Dollar:</strong> Users forget to invest and miss growth.</li>
+              <li><strong>Confusing Savings Plans:</strong> Users struggle with target savings plan selection.</li>
+              <li><strong>Unclear Spending Insights:</strong> Users want better visualization of progress.</li>
+            </ul>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-panel-title">Opportunity Statement</div>
+            <p style="margin-top:0.5rem;">
+              Improve automated investment features, simplify plan selection, and provide clearer insights to enhance user retention and satisfaction.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Research & Insights -->
+      <section class="cs-section">
+        <span class="eyebrow">02 / Research &amp; Insights (Users &amp; Competitors)</span>
+        <h2>User interviews &amp; competitive benchmark</h2>
+        <div class="cs-grid-3">
+          <div class="cs-panel">
+            <div class="cs-stat">4 / 5</div>
+            <div class="cs-panel-title">Forgot manual transfers</div>
+            <p>Forgot to manually move funds to Flex Dollar.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-stat">3 / 5</div>
+            <div class="cs-panel-title">Plans felt confusing</div>
+            <p>Found multiple savings plans confusing to navigate.</p>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-stat">5 / 5</div>
+            <div class="cs-panel-title">Wanted visual tracking</div>
+            <p>All 5 wanted visual tracking of goals and returns.</p>
+          </div>
+        </div>
+
+        <div class="cs-media" style="max-width:640px;margin-left:auto;margin-right:auto;">
+          <img src="assets/piggyvest/piggyvest-chart.jpg" alt="User Research Insights (n=5) bar chart: Wanted visual tracking (5), Savings plans confusing (3), Forgot to move funds to Flex Dollar (4)">
+        </div>
+
+        <p>Competitors like <strong>ChipperCash, Kuda, and ALAT</strong> already offer auto-invest options, guided savings onboarding, and richer visual dashboards:</p>
+        <div class="cs-table-wrap">
+          <table class="cs-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>PiggyVest</th>
+                <th>ChipperCash</th>
+                <th>Kuda</th>
+                <th>ALAT</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Auto-invest options</strong></td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+              <tr><td><strong>Guided savings onboarding</strong></td><td>Partial</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+              <tr><td><strong>Visual dashboards</strong></td><td>Basic</td><td>Advanced</td><td>Intermediate</td><td>Advanced</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Ideation & Prioritization -->
+      <section class="cs-section">
+        <span class="eyebrow">03 / Ideation, Prioritization &amp; Trade-Offs</span>
+        <h2>Proposed solutions &amp; sequencing decisions</h2>
+        <div class="cs-grid-3">
+          <div class="cs-panel">
+            <span class="eyebrow" style="margin-bottom:0.4rem;">Priority 1</span>
+            <div class="cs-panel-title">AutoFlex Feature</div>
+            <p>Automatic recurring transfers to Flex Dollar. <strong>Trade-off:</strong> Higher backend effort, but highest ROI and user impact.</p>
+          </div>
+          <div class="cs-panel">
+            <span class="eyebrow" style="margin-bottom:0.4rem;">Priority 2</span>
+            <div class="cs-panel-title">Dashboard Enhancements</div>
+            <p>Visual insights on savings growth, returns, and goal progress. <strong>Trade-off:</strong> Visually intensive; can be rolled out right after AutoFlex.</p>
+          </div>
+          <div class="cs-panel">
+            <span class="eyebrow" style="margin-bottom:0.4rem;">Priority 3</span>
+            <div class="cs-panel-title">Simplified Onboarding</div>
+            <p>Step-by-step guidance to help users understand and select the right savings plan without confusion.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action & Key Takeaways -->
+      <section class="cs-section">
+        <span class="eyebrow">04 / Call to Action &amp; Key Takeaways</span>
+        <h2>Next steps &amp; validation hypothesis</h2>
+        <div class="cs-grid-2">
+          <div class="cs-panel">
+            <div class="cs-panel-title">Call to Action</div>
+            <ul class="cs-list" style="margin:0.5rem 0 0;">
+              <li>Build high-fidelity Figma screens</li>
+              <li>Test AutoFlex &amp; plan selection with 5 users</li>
+              <li>Track adoption &amp; goal completion</li>
+              <li>Hypothesis: <strong>+20% Flex Dollar adoption</strong></li>
+            </ul>
+          </div>
+          <div class="cs-panel">
+            <div class="cs-panel-title">Key Takeaways</div>
+            <ul class="cs-list" style="margin:0.5rem 0 0;">
+              <li>Clear visuals = better understanding</li>
+              <li>Users need guided plan selection</li>
+              <li>Next iteration: introduce smart recommender</li>
+            </ul>
+          </div>
+        </div>
+        <div class="cs-note">
+          <strong>Hypothesis note:</strong> The projected +20% Flex Dollar adoption is an untested hypothesis—the proposed solutions have not been built or launched.
+        </div>
+      </section>
+
+      <div class="cs-next">
+        <a href="index.html#work" class="btn-secondary-light">← All Case Studies</a>
+        <a href="case-bipay.html" class="btn-yellow">Next: BiPay Product Strategy →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-bar" style="border-top:none;padding-top:0;">
+        <span>© 2026 Lagos, Nigeria · UTC+1 · Open to remote.</span>
+        <div class="footer-socials">
+          <a href="mailto:gracebabatunde2000@gmail.com">gracebabatunde2000@gmail.com</a>
+          <a href="https://www.linkedin.com/in/grace-babatunde" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
