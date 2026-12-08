@@ -104,7 +104,7 @@
 
   const QA_BANK = {
     'What do you actually do?':
-      "I'm a Product Manager with 3+ years of experience across fintech, B2B software and digital products. I investigate user friction, build product strategies, write sprint-ready user stories with clear acceptance criteria, and partner with distributed engineering teams to ship.",
+      "I'm a Product Manager with 3+ years of experience across fintech, B2B SaaS and digital products. I work with users, business teams and engineers to understand problems and turn them into products that work. I research user needs, identify product gaps, plan roadmaps, write clear product requirements and create sprint-ready user stories with defined acceptance criteria—while working closely with design and engineering teams to manage priorities, support product delivery and improve products based on user feedback and performance.",
     'Tell me about PiggyVest':
       "PiggyVest was an independent 1–2 week retention case study in July 2025. I interviewed and surveyed 5 users: 4 of 5 forgot to move money into Flex Dollar manually, 3 of 5 found savings plans confusing, and all 5 wanted better visual tracking. I benchmarked ChipperCash, Kuda, and ALAT, then prioritized AutoFlex first—with a projected 20% adoption hypothesis (untested, not launched).",
     'How did you optimize Jira?':
