@@ -21,8 +21,14 @@
     }
     .cs-media img {
       width: 100%;
-      height: auto;
+      max-height: 520px;
+      object-fit: cover;
+      object-position: center;
       display: block;
+    }
+    .cs-media.is-workflow img {
+      max-height: 290px;
+      object-position: center;
     }
     .cs-table-wrap {
       overflow-x: auto;
@@ -277,7 +283,7 @@
       <section class="cs-section">
         <span class="eyebrow">06 / The Solution · Jira Workflow Optimization</span>
         <h2>From chaos to clarity</h2>
-        <div class="cs-media">
+        <div class="cs-media is-workflow">
           <img src="assets/jira/jira-workflow.jpg" alt="Six-Stage Jira Workflow: Backlog, To Do, In Progress, Code Review, Testing, Done">
         </div>
         <ul class="cs-list">
